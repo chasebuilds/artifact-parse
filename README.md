@@ -157,6 +157,10 @@ Compressed Prefetch almost always fails after a flip, as expected: one wrong bit
 - libyal format documentation, used as a reference only (no code or bindings): libregf "Windows NT Registry File (REGF) format", libscca "Windows Prefetch File (PF) format", liblnk "Windows Shortcut File (LNK) format", libfwsi "Windows Shell Item format".
 - Chromium `history` and Firefox Places database schemas.
 
+## Used by
+
+- [persist-hunt](https://github.com/chasebuilds/persist-hunt): Windows persistence auditor that reads hives and LNK files through these parsers.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
