@@ -1,0 +1,35 @@
+# caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+
+# outputs
+timeline_out/
+out/
+*.csv
+*.jsonl
+timeline.html
+
+# evidence never belongs in the repo
+*.pf
+*.lnk
+*.dat
+*.DAT
+*.LOG1
+*.LOG2
+History
+places.sqlite
+
+# working notes
+HANDOFF.md
+NOTES.md
+notes/
+task_plan.md
+findings.md
+progress.md

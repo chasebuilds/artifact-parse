@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artifact-parse"
+version = "0.1.0"
+description = "From-scratch, stdlib-only parsers for Windows forensic artifacts (regf, Prefetch, LNK, browser history) with a timeline builder"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "chasebuilds" }]
+keywords = ["forensics", "dfir", "registry", "prefetch", "lnk", "timeline"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Topic :: Security",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+artifact-parse = "artifact_parse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/artifact_parse/html_report.py" = ["E501"]  # embedded CSS
+
+[tool.ruff.lint.isort]
+known-first-party = ["artifact_parse", "builders"]
