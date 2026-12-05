@@ -161,6 +161,10 @@ Compressed Prefetch almost always fails after a flip, as expected: one wrong bit
 
 - [persist-hunt](https://github.com/chasebuilds/persist-hunt): Windows persistence auditor that reads hives and LNK files through these parsers.
 
+## Related projects
+
+- [win-evtx-lite](https://github.com/chasebuilds/win-evtx-lite): Windows event log triage from exported XML/JSON
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
